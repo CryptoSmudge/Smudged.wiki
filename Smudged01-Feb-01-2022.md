@@ -1,1 +1,1 @@
-a
+![](https://github.com/CryptoSmudge/Smudged/blob/main/SMUDGED02_NotLikeDogs.jpg)
